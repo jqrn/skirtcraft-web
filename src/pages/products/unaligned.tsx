@@ -103,6 +103,7 @@ const UnalignedSkirtProductPage = () => (
     ]}
     soldOutColorSizes={[
       new ColorSize('Black', '30-31'),
+      new ColorSize('Black', '32-33'),
       new ColorSize('Black', '34-35'),
       new ColorSize('Grey', '30-31'),
       new ColorSize('Grey', '32-33'),
